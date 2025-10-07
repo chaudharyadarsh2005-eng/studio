@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "cityscape-background",
+      "description": "A dynamic cityscape for the game background.",
+      "imageUrl": "https://images.unsplash.com/photo-1634496510773-f3c39737bf4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaXR5c2NhcGUlMjBuaWdodHxlbnwwfHx8fDE3NTk3NzYzMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cityscape night"
+    }
+  ]
 }
